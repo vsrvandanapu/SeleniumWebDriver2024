@@ -1,0 +1,16 @@
+package filehandling;
+
+import java.io.File;
+import java.io.IOException;
+
+public class Test4 {
+
+	public static void main(String[] args) throws IOException {
+		
+		File fileName = new File("C:\\Users\\A1\\Desktop\\Yasaswini.txt");
+		fileName.createNewFile();
+		
+
+	}
+
+}
